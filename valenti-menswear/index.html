@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Valenti · Concept preview by STARRA LLC</title>
+<meta name="description" content="A concept preview prepared for Valenti by STARRA LLC. Not the official Valenti website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0C1424; --navy-2:#111B30; --navy-3:#18243D; --ink:#16181D; --charcoal:#23262D;
+  --ivory:#F4EFE6; --ivory-2:#EAE3D6; --paper:#FBF8F2;
+  --brass:#B8975A; --brass-2:#D2B982; --brass-deep:#8C6F3C;
+  --rule-dark:rgba(210,185,130,.28); --rule-light:rgba(22,24,29,.16);
+  --serif:'Cormorant Garamond','Times New Roman',serif; --sans:'Jost','Helvetica Neue',Arial,sans-serif;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--navy);color:var(--ivory);font-family:var(--sans);font-weight:400;font-size:17px;line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:var(--ivory);color:var(--ink);padding:10px 14px;z-index:99}
+:focus-visible{outline:2px solid var(--brass-2);outline-offset:3px}
+
+/* concept ribbon */
+.ribbon{background:#07090F;color:#C9C3B6;font-size:12.5px;letter-spacing:.04em;text-align:center;padding:9px 16px;border-bottom:1px solid var(--rule-dark)}
+.ribbon b{color:var(--brass-2);font-weight:500}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:40;background:rgba(12,20,36,.96);border-bottom:1px solid var(--rule-dark)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand .emblem{width:34px;height:34px}
+.brand .word{height:17px;width:auto}
+.links{display:none;gap:30px;font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+.links a{text-decoration:none;color:#D9D3C6;padding:8px 0;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
+.links a:hover{color:var(--brass-2);border-color:var(--brass)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 26px;font-family:var(--sans);font-size:13px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;border:1px solid var(--brass);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn-solid{background:var(--brass);color:#0B0F18}
+.btn-solid:hover{background:var(--brass-2);border-color:var(--brass-2)}
+.btn-line{background:transparent;color:var(--ivory)}
+.btn-line:hover{border-color:var(--brass-2);color:var(--brass-2)}
+.on-light .btn-line{color:var(--ink);border-color:var(--ink)}
+.on-light .btn-line:hover{color:var(--brass-deep);border-color:var(--brass-deep)}
+.nav .btn{min-height:42px;padding:0 16px;font-size:11px;letter-spacing:.14em}
+.btn{white-space:nowrap}
+
+/* type */
+.eyebrow{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--brass-2);margin:0 0 18px;display:flex;align-items:center;gap:14px}
+.eyebrow .num{font-family:var(--serif);font-size:19px;letter-spacing:.08em;font-style:italic;text-transform:none}
+.eyebrow::after{content:"";height:1px;width:56px;background:var(--brass)}
+.on-light .eyebrow{color:var(--brass-deep)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0;letter-spacing:-.005em}
+h1{font-size:clamp(46px,8.6vw,92px);line-height:.98}
+h2{font-size:clamp(36px,5.4vw,60px);line-height:1.04}
+h3{font-size:28px;line-height:1.15}
+em{font-style:italic;color:var(--brass-2);font-weight:400}
+.on-light em{color:var(--brass-deep)}
+.lede{font-size:19px;line-height:1.65;color:#D5CFC2;max-width:34em;font-weight:300}
+.on-light .lede{color:#3D4048}
+section{padding:84px 0}
+.on-light{background:var(--ivory);color:var(--ink)}
+.rule{height:1px;background:var(--rule-dark);border:0;margin:0}
+.on-light .rule{background:var(--rule-light)}
+
+/* hero */
+.hero{padding:0;position:relative;background:var(--navy)}
+.hero-grid{display:grid;grid-template-columns:1fr}
+.hero-copy{padding:56px 24px 48px;display:flex;flex-direction:column;justify-content:center}
+.hero-copy .lede{margin:26px 0 34px}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px}
+.hero-note{margin-top:22px;font-size:13.5px;color:#A8A397;letter-spacing:.02em}
+.hero-img{position:relative;min-height:440px;overflow:hidden}
+.hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 30%}
+.hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,20,36,.55) 0%,rgba(12,20,36,0) 30%,rgba(12,20,36,0) 70%,rgba(12,20,36,.6) 100%)}
+.hero-img .frame{position:absolute;inset:18px;border:1px solid rgba(210,185,130,.45);z-index:2;pointer-events:none}
+
+/* showroom strip */
+.strip{border-top:1px solid var(--rule-dark);border-bottom:1px solid var(--rule-dark);background:var(--navy-2)}
+.strip .wrap{display:grid;grid-template-columns:1fr;gap:0}
+.strip .cell{padding:22px 0;display:flex;flex-direction:column;gap:4px;border-bottom:1px solid var(--rule-dark)}
+.strip .cell:last-child{border-bottom:0}
+.strip .k{font-size:11.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--brass-2)}
+.strip .v{font-family:var(--serif);font-size:23px;line-height:1.2}
+.strip .h{font-size:14.5px;color:#BDB7AA}
+
+/* ways in */
+.head{display:grid;gap:22px;margin-bottom:48px}
+.ways{display:grid;grid-template-columns:1fr;gap:36px}
+.way{display:flex;flex-direction:column;text-decoration:none}
+.way .ph{aspect-ratio:4/5;overflow:hidden;background:var(--ivory-2);position:relative}
+.way .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.way:hover .ph img{transform:scale(1.03)}
+.way .roman{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--brass-deep);margin:20px 0 4px}
+.way p{margin:8px 0 14px;color:#454850;font-size:16px}
+.way .more{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);border-bottom:1px solid var(--brass);align-self:flex-start;padding-bottom:4px}
+.way .ph.art{display:flex;align-items:center;justify-content:center;background:var(--navy);}
+.way .ph.art svg{width:86%;height:auto}
+
+/* fitting steps */
+.steps{display:grid;grid-template-columns:1fr;gap:0;border-top:1px solid var(--rule-dark)}
+.step{padding:28px 0;border-bottom:1px solid var(--rule-dark);display:grid;grid-template-columns:64px 1fr;gap:8px}
+.step .n{font-family:var(--serif);font-style:italic;font-size:34px;color:var(--brass-2);line-height:1}
+.step h3{font-size:26px}
+.step p{margin:8px 0 0;color:#C6C0B3;font-size:16px;font-weight:300}
+
+/* cloth */
+.cloth{display:grid;grid-template-columns:1fr;gap:40px;align-items:center}
+.cloth .ph{aspect-ratio:1/1;overflow:hidden;position:relative}
+.cloth .ph img{width:100%;height:100%;object-fit:cover}
+.cloth .ph::after{content:"";position:absolute;inset:14px;border:1px solid rgba(244,239,230,.5)}
+.details{list-style:none;padding:0;margin:30px 0 0;border-top:1px solid var(--rule-light)}
+.details li{display:flex;justify-content:space-between;gap:18px;padding:15px 0;border-bottom:1px solid var(--rule-light);font-size:16px}
+.details li span:first-child{font-family:var(--serif);font-size:21px}
+.details li span:last-child{color:#5A5D65;text-align:right;font-size:14.5px;align-self:center}
+
+/* weddings */
+.wed{position:relative;padding:0;background:var(--navy-2)}
+.wed-grid{display:grid;grid-template-columns:1fr}
+.wed-img{min-height:380px;position:relative;overflow:hidden}
+.wed-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.wed-copy{padding:60px 24px}
+.asks{display:grid;grid-template-columns:1fr 1fr;gap:0;margin:30px 0 34px;border:1px solid var(--rule-dark)}
+.asks>div{padding:20px}
+.asks>div+div{border-left:1px solid var(--rule-dark)}
+.asks .k{font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--brass-2)}
+.asks .v{font-family:var(--serif);font-size:23px;margin-top:6px}
+
+/* showrooms */
+.rooms{display:grid;grid-template-columns:1fr;gap:40px}
+.room{background:var(--paper);border:1px solid var(--rule-light)}
+.room .ph{aspect-ratio:3/2;overflow:hidden;background:#fff}
+.room .ph img{width:100%;height:100%;object-fit:cover}
+.room .body{padding:28px 26px 30px}
+.room .tag{font-size:11.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--brass-deep)}
+.room h3{font-size:32px;margin:8px 0 14px}
+.room address{font-style:normal;color:#3D4048;font-size:16px}
+.hours{margin:18px 0 22px;padding:0;list-style:none;border-top:1px solid var(--rule-light)}
+.hours li{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--rule-light);font-size:15.5px}
+.hours li span:last-child{font-weight:500}
+.room .cta-row .btn{flex:1 1 180px}
+.credit{font-size:12.5px;color:#6A6D74;margin-top:14px}
+
+/* request */
+.request{background:var(--navy)}
+.req-grid{display:grid;grid-template-columns:1fr;gap:44px}
+.card{background:var(--navy-2);border:1px solid var(--rule-dark);padding:26px 22px 28px}
+.progress{display:flex;gap:8px;margin-bottom:26px}
+.progress i{flex:1;height:2px;background:rgba(210,185,130,.22);transition:background .3s}
+.progress i.on{background:var(--brass-2)}
+.q{font-family:var(--serif);font-size:28px;line-height:1.15;margin:0 0 6px}
+.qsub{font-size:14.5px;color:#A8A397;margin:0 0 20px}
+.opts{display:grid;gap:10px}
+.opts.two{grid-template-columns:1fr 1fr}
+.opts.three{grid-template-columns:repeat(3,1fr)}
+.opt{appearance:none;font:inherit;color:var(--ivory);text-align:left;background:transparent;border:1px solid var(--rule-dark);padding:15px 16px;min-height:54px;cursor:pointer;transition:border-color .2s,background .2s}
+.opt small{display:block;color:#A8A397;font-size:13px;margin-top:3px}
+.opt:hover{border-color:var(--brass)}
+.opt[aria-pressed="true"]{border-color:var(--brass-2);background:rgba(184,151,90,.14)}
+.opt.center{text-align:center}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fields .full{grid-column:1/-1}
+label.f{display:flex;flex-direction:column;gap:6px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#BDB7AA}
+label.f input{font:inherit;font-size:16px;letter-spacing:0;text-transform:none;color:var(--ivory);background:transparent;border:0;border-bottom:1px solid var(--rule-dark);padding:10px 0;border-radius:0}
+label.f input:focus{outline:0;border-color:var(--brass-2)}
+.check{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:#C6C0B3;margin-top:16px}
+.check input{width:18px;height:18px;margin-top:3px;accent-color:#B8975A}
+.stepnav{display:flex;justify-content:space-between;gap:12px;margin-top:26px}
+.stepnav .btn{min-height:46px}
+.pane{display:none}.pane.on{display:block}
+.fine{font-size:13px;color:#A8A397;margin-top:18px;line-height:1.55}
+.done{text-align:center;padding:26px 6px}
+.done .mark{width:54px;height:54px;border:1px solid var(--brass-2);border-radius:50%;display:inline-flex;align-items:center;justify-content:center;margin-bottom:18px;color:var(--brass-2);font-family:var(--serif);font-size:26px;font-style:italic}
+.summary{margin:18px 0 0;padding:0;list-style:none;border-top:1px solid var(--rule-dark);text-align:left}
+.summary li{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid var(--rule-dark);font-size:15px}
+.summary li span:first-child{color:#A8A397}
+
+/* footer */
+footer{background:#080D18;border-top:1px solid var(--rule-dark);padding:56px 0 110px;font-size:15px;color:#BDB7AA}
+.foot{display:grid;grid-template-columns:1fr;gap:34px}
+footer h4{font-family:var(--sans);font-weight:500;font-size:11.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--brass-2);margin:0 0 12px}
+footer .word{height:20px;margin-bottom:16px}
+footer a{text-decoration:none;border-bottom:1px solid var(--rule-dark)}
+.by{margin-top:40px;padding-top:22px;border-top:1px solid var(--rule-dark);font-size:13px;color:#8F8A7E;line-height:1.7}
+.by b{color:var(--brass-2);font-weight:500}
+
+/* mobile bar */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(8,13,24,.97);border-top:1px solid var(--rule-dark);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px}
+.mbar .btn{flex:1;min-height:48px;padding:0 8px;letter-spacing:.14em;font-size:12px}
+
+.rv{opacity:1}
+
+@media (min-width:760px){
+  .wrap{padding:0 40px}
+  section{padding:120px 0}
+  .links{display:flex}
+  .mbar{display:none}
+  footer{padding-bottom:56px}
+  .hero-grid{grid-template-columns:1.05fr .95fr;min-height:680px}
+  .hero-copy{padding:80px 56px 80px max(40px,calc((100vw - 1180px)/2 + 40px))}
+  .hero-img{min-height:0}
+  .strip .wrap{grid-template-columns:1fr 1fr 1fr}
+  .strip .cell{padding:26px 28px;border-bottom:0;border-left:1px solid var(--rule-dark)}
+  .strip .cell:first-child{border-left:0;padding-left:0}
+  .head{grid-template-columns:1.1fr .9fr;align-items:end;gap:60px;margin-bottom:64px}
+  .ways{grid-template-columns:repeat(4,1fr);gap:26px}
+  .steps{grid-template-columns:repeat(4,1fr);border-top:1px solid var(--rule-dark)}
+  .step{grid-template-columns:1fr;padding:34px 26px 10px 0;border-bottom:0;border-left:1px solid var(--rule-dark);padding-left:26px}
+  .step:first-child{border-left:0;padding-left:0}
+  .step .n{margin-bottom:26px}
+  .cloth{grid-template-columns:.9fr 1.1fr;gap:80px}
+  .wed-grid{grid-template-columns:1fr 1fr}
+  .wed-copy{padding:110px 64px;max-width:640px}
+  .wed-img{min-height:640px}
+  .rooms{grid-template-columns:1fr 1fr;gap:34px}
+  .req-grid{grid-template-columns:.85fr 1.15fr;gap:80px;align-items:start}
+  .card{padding:40px 40px 42px}
+  .foot{grid-template-columns:1.2fr 1fr 1fr 1fr;gap:40px}
+}
+@media (max-width:380px){
+  .opts.three{grid-template-columns:1fr 1fr}
+  .fields{grid-template-columns:1fr}
+  .brand .word{height:14px}
+  .nav .btn{padding:0 12px;letter-spacing:.12em}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.way .ph img{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon"><b>Concept preview</b> prepared for Valenti by STARRA LLC. Not the official Valenti website.</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Valenti, top of page">
+      <img class="emblem" src="img/valenti-emblem.png" alt="" width="34" height="34">
+      <img class="word" src="img/valenti-wordmark-full.png" alt="Valenti" width="97" height="17">
+    </a>
+    <nav class="links" aria-label="Primary">
+      <a href="#ways">Custom</a><a href="#ways">Ready-to-wear</a><a href="#weddings">Weddings</a><a href="#ways">Alterations</a><a href="#showrooms">Showrooms</a>
+    </nav>
+    <a class="btn btn-solid" href="#request">Request a fitting</a>
+  </div>
+</header>
+
+<main id="main">
+<span id="top"></span>
+<section class="hero">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow rv">Green Hills · Nashville</p>
+      <h1 class="rv">The suit begins with a <em>conversation.</em></h1>
+      <p class="lede rv">Custom suits, ready-to-wear, wedding parties and alterations, fitted in person at two Green Hills showrooms.</p>
+      <div class="cta-row rv">
+        <a class="btn btn-solid" href="#request">Request a fitting</a>
+        <a class="btn btn-line" href="#showrooms">Visit a showroom</a>
+      </div>
+      <p class="hero-note rv">A request, not a booking. The Valenti team follows up to confirm your time.</p>
+    </div>
+    <div class="hero-img">
+      <img src="img/hero-1024.webp" alt="A man in a navy three-piece suit standing by a window at dusk" width="1024" height="1024" fetchpriority="high">
+      <div class="frame"></div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <div class="cell"><span class="k">Richard Jones Road</span><span class="v">2002 Richard Jones Road, Suite B104</span><span class="h">Every day, 10am – 7pm</span></div>
+    <div class="cell"><span class="k">The Mall at Green Hills</span><span class="v">2126 Abbott Martin Road, Suite 250</span><span class="h">Mon – Sat 10am – 8pm · Sun 11am – 6pm</span></div>
+    <div class="cell"><span class="k">Two showrooms</span><span class="v">A few minutes apart</span><span class="h">Nashville, TN 37215</span></div>
+  </div>
+</div>
+
+<section class="on-light" id="ways">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow rv"><span class="num">I</span> The house</p>
+        <h2 class="rv">Four ways through <em>the door.</em></h2>
+      </div>
+      <p class="lede rv">Come for one suit or for the whole wedding party. Each visit starts the same way: someone looks at you, not at a screen.</p>
+    </div>
+    <div class="ways">
+      <a class="way rv" href="#request">
+        <div class="ph"><img src="img/custom-1024.webp" alt="A tailor chalking the lapel of a navy jacket on a form" loading="lazy" width="1024" height="1024"></div>
+        <span class="roman">I</span><h3>Custom</h3>
+        <p>Measured for your shoulders and your posture, then built in the cloth you choose.</p>
+        <span class="more">Begin a custom suit</span>
+      </a>
+      <a class="way rv" href="#request">
+        <div class="ph"><img src="img/rack-1024.webp" alt="Suit jackets in navy, charcoal and tobacco on a rail" loading="lazy" width="1024" height="1024"></div>
+        <span class="roman">II</span><h3>Ready-to-wear</h3>
+        <p>For the date that is close. Try it on, and we will fit it to you in house.</p>
+        <span class="more">Try on in person</span>
+      </a>
+      <a class="way rv" href="#weddings">
+        <div class="ph"><img src="img/wedding-1024.webp" alt="Groomsmen in navy suits adjusting cuffs and boutonnieres" loading="lazy" width="1024" height="1024"></div>
+        <span class="roman">III</span><h3>Weddings</h3>
+        <p>One look, one plan, and every groomsman measured before the day.</p>
+        <span class="more">Plan the party</span>
+      </a>
+      <a class="way rv" href="#request">
+        <div class="ph art" role="img" aria-label="Line drawing of tailor's shears, a tape measure and pins">
+          <svg viewBox="0 0 240 300" fill="none" stroke="#D2B982" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M70 60 L150 210"/><path d="M170 60 L90 210"/>
+            <ellipse cx="80" cy="232" rx="20" ry="26" transform="rotate(-18 80 232)"/><ellipse cx="160" cy="232" rx="20" ry="26" transform="rotate(18 160 232)"/>
+            <circle cx="120" cy="150" r="3.5"/>
+            <path d="M28 276 H212" stroke-dasharray="1 9"/><path d="M28 270 V282 M74 270 V282 M120 268 V284 M166 270 V282 M212 270 V282"/>
+            <path d="M196 40 L206 86"/><circle cx="195" cy="36" r="4"/><path d="M40 48 L52 92"/><circle cx="39" cy="44" r="4"/>
+          </svg>
+        </div>
+        <span class="roman">IV</span><h3>Alterations</h3>
+        <p>Bring the suit that almost fits. We assess it on you and say what is practical.</p>
+        <span class="more">Book an assessment</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="fitting">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow rv"><span class="num">II</span> The fitting</p>
+        <h2 class="rv">Unhurried, and <em>in person.</em></h2>
+      </div>
+      <p class="lede rv">Four steps, kept simple. Tell us the date you are working toward and we plan back from there.</p>
+    </div>
+    <div class="steps">
+      <div class="step rv"><span class="n">i.</span><div><h3>The occasion</h3><p>Where you will wear it, how often, and what already hangs in your wardrobe.</p></div></div>
+      <div class="step rv"><span class="n">ii.</span><div><h3>The measure</h3><p>Measurements, posture and shoulder slope, taken in front of the mirror.</p></div></div>
+      <div class="step rv"><span class="n">iii.</span><div><h3>The plan</h3><p>Cloth, cut and details agreed together, with timing discussed before you decide.</p></div></div>
+      <div class="step rv"><span class="n">iv.</span><div><h3>The final fitting</h3><p>You try it on with us, and the last adjustments are made before it leaves.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="on-light" id="cloth">
+  <div class="wrap cloth">
+    <div class="ph rv"><img src="img/fabric-1024.webp" alt="Navy wool cloth with a brass button and a gold jacquard lining" loading="lazy" width="1024" height="1024"></div>
+    <div>
+      <p class="eyebrow rv"><span class="num">III</span> Cloth and details</p>
+      <h2 class="rv">Cloth first. Then <em>everything else.</em></h2>
+      <p class="lede rv" style="margin-top:22px">Handle the wool, hold the lining against it, and settle the details with someone who will tell you when one is one too many.</p>
+      <ul class="details rv">
+        <li><span>Lapel</span><span>Notch or peak, single or double-breasted</span></li>
+        <li><span>Trouser</span><span>Rise, pleats and break</span></li>
+        <li><span>Lining</span><span>Colour and pocket details</span></li>
+        <li><span>Signature</span><span>A monogram, or a quiet personal detail</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="wed" id="weddings">
+  <div class="wed-grid">
+    <div class="wed-img"><img src="img/wedding-1024.webp" alt="A groom and his groomsmen in matching navy suits" loading="lazy" width="1024" height="1024"></div>
+    <div class="wed-copy">
+      <p class="eyebrow rv"><span class="num">IV</span> Weddings</p>
+      <h2 class="rv">One date. <em>Every man ready.</em></h2>
+      <p class="lede rv" style="margin-top:22px">We start with the groom, agree the look, then keep the whole party measured and fitted on a single plan.</p>
+      <div class="asks rv">
+        <div><div class="k">Bring us</div><div class="v">Your wedding date</div></div>
+        <div><div class="k">And</div><div class="v">Your party size</div></div>
+      </div>
+      <a class="btn btn-solid rv" href="#request" data-pick="wedding">Request a wedding fitting</a>
+    </div>
+  </div>
+</section>
+
+<section class="on-light" id="showrooms">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow rv"><span class="num">V</span> Showrooms</p>
+        <h2 class="rv">Two rooms in <em>Green Hills.</em></h2>
+      </div>
+      <p class="lede rv">Both open seven days. Choose the one that suits your day, and we will take it from there.</p>
+    </div>
+    <div class="rooms">
+      <article class="room rv">
+        <div class="ph"><img src="img/richard-jones-watercolor.webp" alt="Watercolor of the Valenti Menswear and Alterations storefront on Richard Jones Road" loading="lazy" width="1280" height="916"></div>
+        <div class="body">
+          <span class="tag">Showroom I</span>
+          <h3>Richard Jones Road</h3>
+          <address>2002 Richard Jones Road, Suite B104<br>Nashville, TN 37215</address>
+          <ul class="hours"><li><span>Every day</span><span>10am – 7pm</span></li></ul>
+          <div class="cta-row">
+            <a class="btn btn-solid" href="#request" data-room="rjr">Request a fitting</a>
+            <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=2002+Richard+Jones+Road+Suite+B104+Nashville+TN+37215" rel="noopener">Directions</a>
+          </div>
+        </div>
+      </article>
+      <article class="room rv">
+        <div class="ph"><img src="img/mall-watercolor-1280.webp" alt="Watercolor of the Valenti store inside The Mall at Green Hills" loading="lazy" width="1280" height="853"></div>
+        <div class="body">
+          <span class="tag">Showroom II</span>
+          <h3>The Mall at Green Hills</h3>
+          <address>2126 Abbott Martin Road, Suite 250<br>Nashville, TN 37215</address>
+          <ul class="hours"><li><span>Monday – Saturday</span><span>10am – 8pm</span></li><li><span>Sunday</span><span>11am – 6pm</span></li></ul>
+          <div class="cta-row">
+            <a class="btn btn-solid" href="#request" data-room="mall">Plan a visit</a>
+            <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=2126+Abbott+Martin+Road+Suite+250+Nashville+TN+37215" rel="noopener">Directions</a>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="credit">Storefront watercolors supplied by Valenti.</p>
+  </div>
+</section>
+
+<section class="request" id="request">
+  <div class="wrap req-grid">
+    <div>
+      <p class="eyebrow rv"><span class="num">VI</span> Request a fitting</p>
+      <h2 class="rv">Four short questions. <em>Then we call you.</em></h2>
+      <p class="lede rv" style="margin-top:22px">Tell us where, what for and when. Your request goes to the Valenti team, who follow up to confirm a time.</p>
+      <p class="fine rv">Concept note: today, online requests are taken for Richard Jones Road. This preview shows how both showrooms could be offered in one flow.</p>
+    </div>
+    <form class="card rv" id="flow" novalidate>
+      <div class="progress" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+
+      <div class="pane on" data-step="0">
+        <p class="q">Which showroom?</p><p class="qsub">Step 1 of 4</p>
+        <div class="opts" role="group" aria-label="Showroom">
+          <button type="button" class="opt" data-k="room" data-v="Richard Jones Road" aria-pressed="true">Richard Jones Road<small>Suite B104 · Every day 10am – 7pm</small></button>
+          <button type="button" class="opt" data-k="room" data-v="The Mall at Green Hills" aria-pressed="false">The Mall at Green Hills<small>Suite 250 · Mon – Sat 10am – 8pm, Sun 11am – 6pm</small></button>
+        </div>
+      </div>
+
+      <div class="pane" data-step="1">
+        <p class="q">What are you coming in for?</p><p class="qsub">Step 2 of 4</p>
+        <div class="opts two" role="group" aria-label="Service">
+          <button type="button" class="opt" data-k="svc" data-v="Custom suit" aria-pressed="true">Custom suit</button>
+          <button type="button" class="opt" data-k="svc" data-v="Ready-to-wear" aria-pressed="false">Ready-to-wear</button>
+          <button type="button" class="opt" data-k="svc" data-v="Wedding party" aria-pressed="false">Wedding party</button>
+          <button type="button" class="opt" data-k="svc" data-v="Alterations" aria-pressed="false">Alterations</button>
+        </div>
+      </div>
+
+      <div class="pane" data-step="2">
+        <p class="q">When suits you?</p><p class="qsub">Step 3 of 4 · Central Time</p>
+        <div class="opts three" role="group" aria-label="Preferred day" id="days"></div>
+        <div class="opts three" role="group" aria-label="Preferred time" style="margin-top:12px">
+          <button type="button" class="opt center" data-k="time" data-v="Morning" aria-pressed="true">Morning</button>
+          <button type="button" class="opt center" data-k="time" data-v="Afternoon" aria-pressed="false">Afternoon</button>
+          <button type="button" class="opt center" data-k="time" data-v="Evening" aria-pressed="false">Evening</button>
+        </div>
+      </div>
+
+      <div class="pane" data-step="3">
+        <p class="q">Where do we reach you?</p><p class="qsub">Step 4 of 4</p>
+        <div class="fields">
+          <label class="f">First name<input name="first" autocomplete="given-name"></label>
+          <label class="f">Last name<input name="last" autocomplete="family-name"></label>
+          <label class="f full">Email<input name="email" type="email" autocomplete="email" inputmode="email"></label>
+          <label class="f full">Phone<input name="phone" type="tel" autocomplete="tel" inputmode="tel"></label>
+        </div>
+        <label class="check"><input type="checkbox" name="offers"><span>Optional: send me Valenti news by email and text. Not required to request a fitting.</span></label>
+      </div>
+
+      <div class="pane" data-step="4">
+        <div class="done">
+          <div class="mark">V</div>
+          <p class="q">This is where the request is received.</p>
+          <p class="qsub" style="margin:8px 0 0">Concept preview only. Nothing was sent or saved.</p>
+          <ul class="summary" id="summary"></ul>
+        </div>
+      </div>
+
+      <div class="stepnav">
+        <button type="button" class="btn btn-line" id="back" hidden>Back</button>
+        <span></span>
+        <button type="button" class="btn btn-solid" id="next">Continue</button>
+      </div>
+      <p class="fine" id="fine">A request, not a confirmed appointment. The team follows up to confirm.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <img class="word" src="img/valenti-wordmark-full.png" alt="Valenti" width="114" height="20">
+        <p style="margin:0;max-width:22em">Custom, ready-to-wear, weddings and alterations in Green Hills, Nashville.</p>
+      </div>
+      <div><h4>Richard Jones Road</h4>2002 Richard Jones Road<br>Suite B104<br>Nashville, TN 37215<br>Every day 10am – 7pm</div>
+      <div><h4>The Mall at Green Hills</h4>2126 Abbott Martin Road<br>Suite 250<br>Nashville, TN 37215<br>Mon – Sat 10am – 8pm<br>Sun 11am – 6pm</div>
+      <div><h4>Write to us</h4><a href="mailto:info@valentimenswear.com">info@valentimenswear.com</a></div>
+    </div>
+    <p class="by"><b>Concept preview.</b> Designed and built by STARRA LLC as a proposal for Valenti. This is not the official Valenti website; the live site is valentimenswear.com. Photography and watercolors are Valenti's own, shown here for proposal purposes only. Forms on this page do not send or store anything.<br>STARRA LLC · 116 Agnes Road, STE 200, Knoxville, TN 37919 · 423-927-8127</p>
+  </div>
+</footer>
+
+<div class="mbar"><a class="btn btn-solid" href="#request">Request a fitting</a><a class="btn btn-line" href="#showrooms">Showrooms</a></div>
+
+<script src="anime.umd.min.js"></script>
+<script>
+(function(){
+  // ---- request flow ----
+  var state={room:'Richard Jones Road',svc:'Custom suit',day:'',time:'Morning'},step=0;
+  var panes=[].slice.call(document.querySelectorAll('.pane')),bars=document.querySelectorAll('.progress i');
+  var next=document.getElementById('next'),back=document.getElementById('back'),fine=document.getElementById('fine');
+  var days=document.getElementById('days'),d=new Date(),fmt=new Intl.DateTimeFormat('en-US',{weekday:'short',month:'short',day:'numeric'});
+  for(var i=1;i<=6;i++){var x=new Date(d.getFullYear(),d.getMonth(),d.getDate()+i),l=fmt.format(x);
+    var b=document.createElement('button');b.type='button';b.className='opt center';b.dataset.k='day';b.dataset.v=l;b.setAttribute('aria-pressed',i===1?'true':'false');b.textContent=l;days.appendChild(b);if(i===1)state.day=l;}
+  function pick(k,v){state[k]=v;document.querySelectorAll('.opt[data-k="'+k+'"]').forEach(function(o){o.setAttribute('aria-pressed',o.dataset.v===v?'true':'false')});}
+  document.getElementById('flow').addEventListener('click',function(e){var o=e.target.closest('.opt');if(o)pick(o.dataset.k,o.dataset.v);});
+  function show(n){step=n;panes.forEach(function(p,i){p.classList.toggle('on',i===n)});
+    bars.forEach(function(b,i){b.classList.toggle('on',i<=n)});
+    back.hidden=(n===0||n===4);next.hidden=(n===4);next.textContent=(n===3?'Send request':'Continue');fine.hidden=(n===4);
+    if(n===4){var s=document.getElementById('summary');s.innerHTML='';[['Showroom',state.room],['Visit',state.svc],['Preferred',state.day+' · '+state.time]].forEach(function(r){var li=document.createElement('li'),a=document.createElement('span'),c=document.createElement('span');a.textContent=r[0];c.textContent=r[1];li.appendChild(a);li.appendChild(c);s.appendChild(li);});}
+    if(window.anime&&!still){anime.animate(panes[n],{opacity:[0,1],translateY:[10,0],duration:320,ease:'outQuad'});}
+  }
+  next.addEventListener('click',function(){show(Math.min(step+1,4))});
+  back.addEventListener('click',function(){show(Math.max(step-1,0))});
+  document.querySelectorAll('[data-room]').forEach(function(a){a.addEventListener('click',function(){pick('room',a.dataset.room==='mall'?'The Mall at Green Hills':'Richard Jones Road');show(0);});});
+  document.querySelectorAll('[data-pick="wedding"]').forEach(function(a){a.addEventListener('click',function(){pick('svc','Wedding party');});});
+
+  // ---- motion (anime.js) ----
+  var q=new URLSearchParams(location.search);
+  var still=q.has('static')||window.matchMedia('(prefers-reduced-motion: reduce)').matches||!window.anime;
+  if(q.has('step'))show(+q.get('step'));
+  if(still)return;
+  var A=anime,els=[].slice.call(document.querySelectorAll('.rv'));
+  var heroEls=els.filter(function(e){return e.closest('.hero')}),rest=els.filter(function(e){return !e.closest('.hero')});
+  rest.forEach(function(e){e.style.opacity=0});
+  A.animate(heroEls,{opacity:[0,1],translateY:[22,0],duration:320,delay:A.stagger(90,{start:120}),ease:'outCubic'});
+  A.animate('.hero-img img',{scale:[1.06,1],duration:1400,ease:'outCubic'});
+  A.animate('.hero-img .frame',{opacity:[0,1],duration:700,delay:500,ease:'outQuad'});
+  var io=new IntersectionObserver(function(en){
+    var inn=en.filter(function(x){return x.isIntersecting}).map(function(x){io.unobserve(x.target);return x.target});
+    if(inn.length)A.animate(inn,{opacity:[0,1],translateY:[20,0],duration:320,delay:A.stagger(70),ease:'outCubic'});
+  },{rootMargin:'0px 0px -8% 0px'});
+  rest.forEach(function(e){io.observe(e)});
+  setTimeout(function(){rest.forEach(function(e){if(getComputedStyle(e).opacity==='0'&&e.getBoundingClientRect().top<innerHeight){e.style.opacity=1}})},2500);
+})();
+</script>
+</body>
+</html>
